@@ -19,5 +19,12 @@
   "entries": 2194,
   "malformed": 8,
   "local_copy": false
+ },
+ {
+  "name": "upload:all.txt",
+  "ok": true,
+  "entries": 6409,
+  "malformed": 0,
+  "local_copy": false
  }
 ]

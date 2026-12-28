@@ -2,10 +2,10 @@
  "updated_utc": "2026-12-28T16:13Z",
  "channels": 196,
  "unverified_excluded": 13994,
- "sources_ok": 3,
+ "sources_ok": 4,
  "sources_failed": [],
  "streams_checked": true,
- "streams_failed_check": 29,
+ "streams_failed_check": 27,
  "by_country": {
   "AE": 9,
   "AT": 8,

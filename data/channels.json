@@ -11,7 +11,8 @@
   "sources": [
    "nexonic",
    "iptv-org",
-   "free-tv"
+   "free-tv",
+   "upload:all.txt"
   ]
  },
  {
@@ -26,7 +27,8 @@
   "sources": [
    "nexonic",
    "iptv-org",
-   "free-tv"
+   "free-tv",
+   "upload:all.txt"
   ]
  },
  {
@@ -40,7 +42,8 @@
   "broadcaster": "Al Arabiya",
   "sources": [
    "nexonic",
-   "iptv-org"
+   "iptv-org",
+   "upload:all.txt"
   ]
  },
  {
@@ -53,7 +56,8 @@
   "category": "News",
   "broadcaster": "Al Arabiya",
   "sources": [
-   "nexonic"
+   "nexonic",
+   "upload:all.txt"
   ]
  },
  {
@@ -67,7 +71,8 @@
   "broadcaster": "Sky News Arabia",
   "sources": [
    "nexonic",
-   "free-tv"
+   "free-tv",
+   "upload:all.txt"
   ]
  },
  {
@@ -107,7 +112,8 @@
   "broadcaster": "Sky News Arabia",
   "sources": [
    "nexonic",
-   "iptv-org"
+   "iptv-org",
+   "upload:all.txt"
   ]
  },
  {
@@ -133,7 +139,8 @@
   "category": "General",
   "broadcaster": "ORF",
   "sources": [
-   "nexonic"
+   "nexonic",
+   "upload:all.txt"
   ]
  },
  {
@@ -173,7 +180,8 @@
   "broadcaster": "ORF",
   "sources": [
    "nexonic",
-   "iptv-org"
+   "iptv-org",
+   "upload:all.txt"
   ]
  },
  {
@@ -186,7 +194,8 @@
   "category": "General",
   "broadcaster": "ORF",
   "sources": [
-   "nexonic"
+   "nexonic",
+   "upload:all.txt"
   ]
  },
  {
@@ -201,7 +210,8 @@
   "sources": [
    "nexonic",
    "iptv-org",
-   "free-tv"
+   "free-tv",
+   "upload:all.txt"
   ]
  },
  {
@@ -215,7 +225,8 @@
   "broadcaster": "ORF",
   "sources": [
    "nexonic",
-   "iptv-org"
+   "iptv-org",
+   "upload:all.txt"
   ]
  },
  {
@@ -229,7 +240,8 @@
   "broadcaster": "ORF",
   "sources": [
    "nexonic",
-   "iptv-org"
+   "iptv-org",
+   "upload:all.txt"
   ]
  },
  {
@@ -242,7 +254,8 @@
   "category": "General",
   "broadcaster": "VRT",
   "sources": [
-   "nexonic"
+   "nexonic",
+   "upload:all.txt"
   ]
  },
  {
@@ -268,7 +281,8 @@
   "category": "General",
   "broadcaster": "VRT",
   "sources": [
-   "nexonic"
+   "nexonic",
+   "upload:all.txt"
   ]
  },
  {
@@ -281,7 +295,8 @@
   "category": "General",
   "broadcaster": "VRT",
   "sources": [
-   "nexonic"
+   "nexonic",
+   "upload:all.txt"
   ]
  },
  {
@@ -307,7 +322,8 @@
   "category": "General",
   "broadcaster": "VRT",
   "sources": [
-   "nexonic"
+   "nexonic",
+   "upload:all.txt"
   ]
  },
  {
@@ -333,7 +349,8 @@
   "category": "General",
   "broadcaster": "VRT",
   "sources": [
-   "nexonic"
+   "nexonic",
+   "upload:all.txt"
   ]
  },
  {
@@ -360,7 +377,8 @@
   "broadcaster": "CCTV+",
   "sources": [
    "nexonic",
-   "iptv-org"
+   "iptv-org",
+   "upload:all.txt"
   ]
  },
  {
@@ -374,7 +392,8 @@
   "broadcaster": "CCTV+",
   "sources": [
    "nexonic",
-   "iptv-org"
+   "iptv-org",
+   "upload:all.txt"
   ]
  },
  {
@@ -387,7 +406,8 @@
   "category": "News",
   "broadcaster": "CGTN",
   "sources": [
-   "nexonic"
+   "nexonic",
+   "upload:all.txt"
   ]
  },
  {
@@ -414,7 +434,8 @@
   "broadcaster": "CGTN",
   "sources": [
    "nexonic",
-   "iptv-org"
+   "iptv-org",
+   "upload:all.txt"
   ]
  },
  {
@@ -427,7 +448,8 @@
   "category": "News",
   "broadcaster": "CGTN",
   "sources": [
-   "nexonic"
+   "nexonic",
+   "upload:all.txt"
   ]
  },
  {
@@ -467,7 +489,8 @@
   "broadcaster": "CGTN",
   "sources": [
    "nexonic",
-   "iptv-org"
+   "iptv-org",
+   "upload:all.txt"
   ]
  },
  {
@@ -481,7 +504,8 @@
   "broadcaster": "CCTV+",
   "sources": [
    "nexonic",
-   "iptv-org"
+   "iptv-org",
+   "upload:all.txt"
   ]
  },
  {
@@ -495,7 +519,8 @@
   "broadcaster": "CGTN",
   "sources": [
    "nexonic",
-   "iptv-org"
+   "iptv-org",
+   "upload:all.txt"
   ]
  },
  {
@@ -509,7 +534,8 @@
   "broadcaster": "CGTN",
   "sources": [
    "nexonic",
-   "iptv-org"
+   "iptv-org",
+   "upload:all.txt"
   ]
  },
  {
@@ -536,7 +562,8 @@
   "broadcaster": "CCTV+",
   "sources": [
    "nexonic",
-   "iptv-org"
+   "iptv-org",
+   "upload:all.txt"
   ]
  },
  {
@@ -550,7 +577,8 @@
   "broadcaster": "CCTV+",
   "sources": [
    "nexonic",
-   "iptv-org"
+   "iptv-org",
+   "upload:all.txt"
   ]
  },
  {
@@ -564,7 +592,8 @@
   "broadcaster": "CCTV+",
   "sources": [
    "nexonic",
-   "iptv-org"
+   "iptv-org",
+   "upload:all.txt"
   ]
  },
  {
@@ -578,7 +607,8 @@
   "broadcaster": "CCTV+",
   "sources": [
    "nexonic",
-   "iptv-org"
+   "iptv-org",
+   "upload:all.txt"
   ]
  },
  {
@@ -592,7 +622,8 @@
   "broadcaster": "CCTV+",
   "sources": [
    "nexonic",
-   "iptv-org"
+   "iptv-org",
+   "upload:all.txt"
   ]
  },
  {
@@ -607,7 +638,8 @@
   "sources": [
    "nexonic",
    "iptv-org",
-   "free-tv"
+   "free-tv",
+   "upload:all.txt"
   ]
  },
  {
@@ -638,7 +670,8 @@
   "sources": [
    "nexonic",
    "iptv-org",
-   "free-tv"
+   "free-tv",
+   "upload:all.txt"
   ]
  },
  {
@@ -653,7 +686,8 @@
   "sources": [
    "nexonic",
    "iptv-org",
-   "free-tv"
+   "free-tv",
+   "upload:all.txt"
   ]
  },
  {
@@ -667,7 +701,8 @@
   "broadcaster": "ARD",
   "sources": [
    "nexonic",
-   "iptv-org"
+   "iptv-org",
+   "upload:all.txt"
   ]
  },
  {
@@ -695,7 +730,8 @@
   "sources": [
    "nexonic",
    "iptv-org",
-   "free-tv"
+   "free-tv",
+   "upload:all.txt"
   ]
  },
  {
@@ -710,7 +746,8 @@
   "sources": [
    "nexonic",
    "iptv-org",
-   "free-tv"
+   "free-tv",
+   "upload:all.txt"
   ]
  },
  {
@@ -725,7 +762,8 @@
   "sources": [
    "nexonic",
    "iptv-org",
-   "free-tv"
+   "free-tv",
+   "upload:all.txt"
   ]
  },
  {
@@ -740,7 +778,8 @@
   "sources": [
    "nexonic",
    "iptv-org",
-   "free-tv"
+   "free-tv",
+   "upload:all.txt"
   ]
  },
  {
@@ -799,7 +838,8 @@
   "broadcaster": "ERR",
   "sources": [
    "nexonic",
-   "iptv-org"
+   "iptv-org",
+   "upload:all.txt"
   ]
  },
  {
@@ -813,7 +853,8 @@
   "broadcaster": "ERR",
   "sources": [
    "nexonic",
-   "iptv-org"
+   "iptv-org",
+   "upload:all.txt"
   ]
  },
  {
@@ -840,7 +881,8 @@
   "broadcaster": "ERR",
   "sources": [
    "nexonic",
-   "iptv-org"
+   "iptv-org",
+   "upload:all.txt"
   ]
  },
  {
@@ -894,7 +936,8 @@
   "sources": [
    "nexonic",
    "iptv-org",
-   "free-tv"
+   "free-tv",
+   "upload:all.txt"
   ]
  },
  {
@@ -907,7 +950,8 @@
   "category": "General",
   "broadcaster": "RTVE",
   "sources": [
-   "nexonic"
+   "nexonic",
+   "upload:all.txt"
   ]
  },
  {
@@ -933,7 +977,8 @@
   "category": "General",
   "broadcaster": "RTVE",
   "sources": [
-   "nexonic"
+   "nexonic",
+   "upload:all.txt"
   ]
  },
  {
@@ -946,7 +991,8 @@
   "category": "General",
   "broadcaster": "RTVE",
   "sources": [
-   "nexonic"
+   "nexonic",
+   "upload:all.txt"
   ]
  },
  {
@@ -1025,7 +1071,8 @@
   "broadcaster": "RTVE",
   "sources": [
    "nexonic",
-   "iptv-org"
+   "iptv-org",
+   "upload:all.txt"
   ]
  },
  {
@@ -1133,7 +1180,8 @@
   "sources": [
    "nexonic",
    "iptv-org",
-   "free-tv"
+   "free-tv",
+   "upload:all.txt"
   ]
  },
  {
@@ -1146,7 +1194,8 @@
   "category": "General",
   "broadcaster": "RTVE",
   "sources": [
-   "nexonic"
+   "nexonic",
+   "upload:all.txt"
   ]
  },
  {
@@ -1199,7 +1248,8 @@
   "broadcaster": "RTVE",
   "sources": [
    "nexonic",
-   "free-tv"
+   "free-tv",
+   "upload:all.txt"
   ]
  },
  {
@@ -1226,7 +1276,8 @@
   "broadcaster": "RTVE",
   "sources": [
    "nexonic",
-   "iptv-org"
+   "iptv-org",
+   "upload:all.txt"
   ]
  },
  {
@@ -1265,7 +1316,8 @@
   "category": "News",
   "broadcaster": "France 24",
   "sources": [
-   "nexonic"
+   "nexonic",
+   "upload:all.txt"
   ]
  },
  {
@@ -1291,7 +1343,8 @@
   "category": "News",
   "broadcaster": "France 24",
   "sources": [
-   "nexonic"
+   "nexonic",
+   "upload:all.txt"
   ]
  },
  {
@@ -1317,7 +1370,8 @@
   "category": "News",
   "broadcaster": "France 24",
   "sources": [
-   "nexonic"
+   "nexonic",
+   "upload:all.txt"
   ]
  },
  {
@@ -1330,7 +1384,8 @@
   "category": "News",
   "broadcaster": "France 24",
   "sources": [
-   "nexonic"
+   "nexonic",
+   "upload:all.txt"
   ]
  },
  {
@@ -1371,7 +1426,8 @@
   "broadcaster": "RAI",
   "sources": [
    "nexonic",
-   "free-tv"
+   "free-tv",
+   "upload:all.txt"
   ]
  },
  {
@@ -1384,7 +1440,8 @@
   "category": "General",
   "broadcaster": "RAI",
   "sources": [
-   "nexonic"
+   "nexonic",
+   "upload:all.txt"
   ]
  },
  {
@@ -1449,7 +1506,8 @@
   "category": "General",
   "broadcaster": "RAI",
   "sources": [
-   "nexonic"
+   "nexonic",
+   "upload:all.txt"
   ]
  },
  {
@@ -1488,7 +1546,8 @@
   "category": "General",
   "broadcaster": "RAI",
   "sources": [
-   "nexonic"
+   "nexonic",
+   "upload:all.txt"
   ]
  },
  {
@@ -1527,7 +1586,8 @@
   "category": "General",
   "broadcaster": "RAI",
   "sources": [
-   "nexonic"
+   "nexonic",
+   "upload:all.txt"
   ]
  },
  {
@@ -1567,7 +1627,8 @@
   "broadcaster": "RAI",
   "sources": [
    "nexonic",
-   "iptv-org"
+   "iptv-org",
+   "upload:all.txt"
   ]
  },
  {
@@ -1593,7 +1654,8 @@
   "category": "Sports",
   "broadcaster": "RAI",
   "sources": [
-   "nexonic"
+   "nexonic",
+   "upload:all.txt"
   ]
  },
  {
@@ -1647,7 +1709,8 @@
   "category": "General",
   "broadcaster": "RAI",
   "sources": [
-   "nexonic"
+   "nexonic",
+   "upload:all.txt"
   ]
  },
  {
@@ -1687,7 +1750,8 @@
   "broadcaster": "NHK World",
   "sources": [
    "nexonic",
-   "iptv-org"
+   "iptv-org",
+   "upload:all.txt"
   ]
  },
  {
@@ -1700,7 +1764,8 @@
   "category": "General",
   "broadcaster": "NHK World",
   "sources": [
-   "nexonic"
+   "nexonic",
+   "upload:all.txt"
   ]
  },
  {
@@ -1714,7 +1779,8 @@
   "broadcaster": "LRT",
   "sources": [
    "nexonic",
-   "iptv-org"
+   "iptv-org",
+   "upload:all.txt"
   ]
  },
  {
@@ -1729,7 +1795,8 @@
   "sources": [
    "nexonic",
    "iptv-org",
-   "free-tv"
+   "free-tv",
+   "upload:all.txt"
   ]
  },
  {
@@ -1743,7 +1810,8 @@
   "broadcaster": "LRT",
   "sources": [
    "nexonic",
-   "iptv-org"
+   "iptv-org",
+   "upload:all.txt"
   ]
  },
  {
@@ -1770,7 +1838,8 @@
   "broadcaster": "LRT",
   "sources": [
    "nexonic",
-   "iptv-org"
+   "iptv-org",
+   "upload:all.txt"
   ]
  },
  {
@@ -2002,7 +2071,8 @@
   "broadcaster": "Al Jazeera",
   "sources": [
    "nexonic",
-   "free-tv"
+   "free-tv",
+   "upload:all.txt"
   ]
  },
  {
@@ -2043,7 +2113,8 @@
   "sources": [
    "nexonic",
    "iptv-org",
-   "free-tv"
+   "free-tv",
+   "upload:all.txt"
   ]
  },
  {
@@ -2057,7 +2128,8 @@
   "broadcaster": "Al Jazeera",
   "sources": [
    "nexonic",
-   "free-tv"
+   "free-tv",
+   "upload:all.txt"
   ]
  },
  {
@@ -2123,7 +2195,8 @@
   "broadcaster": "Al Arabiya",
   "sources": [
    "nexonic",
-   "iptv-org"
+   "iptv-org",
+   "upload:all.txt"
   ]
  },
  {
@@ -2151,7 +2224,8 @@
   "sources": [
    "nexonic",
    "iptv-org",
-   "free-tv"
+   "free-tv",
+   "upload:all.txt"
   ]
  },
  {
@@ -2180,7 +2254,8 @@
   "sources": [
    "nexonic",
    "iptv-org",
-   "free-tv"
+   "free-tv",
+   "upload:all.txt"
   ]
  },
  {
@@ -2274,7 +2349,8 @@
   "sources": [
    "nexonic",
    "iptv-org",
-   "free-tv"
+   "free-tv",
+   "upload:all.txt"
   ]
  },
  {
@@ -2288,7 +2364,8 @@
   "broadcaster": "TRT",
   "sources": [
    "nexonic",
-   "iptv-org"
+   "iptv-org",
+   "upload:all.txt"
   ]
  },
  {
@@ -2303,7 +2380,8 @@
   "sources": [
    "nexonic",
    "iptv-org",
-   "free-tv"
+   "free-tv",
+   "upload:all.txt"
   ]
  },
  {
@@ -2318,7 +2396,8 @@
   "sources": [
    "nexonic",
    "iptv-org",
-   "free-tv"
+   "free-tv",
+   "upload:all.txt"
   ]
  },
  {
@@ -2333,7 +2412,8 @@
   "sources": [
    "nexonic",
    "iptv-org",
-   "free-tv"
+   "free-tv",
+   "upload:all.txt"
   ]
  },
  {
@@ -2348,7 +2428,8 @@
   "sources": [
    "nexonic",
    "iptv-org",
-   "free-tv"
+   "free-tv",
+   "upload:all.txt"
   ]
  },
  {
@@ -2376,7 +2457,8 @@
   "sources": [
    "nexonic",
    "iptv-org",
-   "free-tv"
+   "free-tv",
+   "upload:all.txt"
   ]
  },
  {
@@ -2390,7 +2472,8 @@
   "broadcaster": "TRT",
   "sources": [
    "nexonic",
-   "free-tv"
+   "free-tv",
+   "upload:all.txt"
   ]
  },
  {
@@ -2405,7 +2488,8 @@
   "sources": [
    "nexonic",
    "iptv-org",
-   "free-tv"
+   "free-tv",
+   "upload:all.txt"
   ]
  },
  {
@@ -2419,7 +2503,8 @@
   "broadcaster": "PBS",
   "sources": [
    "nexonic",
-   "iptv-org"
+   "iptv-org",
+   "upload:all.txt"
   ]
  },
  {
@@ -2433,7 +2518,8 @@
   "broadcaster": "PBS",
   "sources": [
    "nexonic",
-   "iptv-org"
+   "iptv-org",
+   "upload:all.txt"
   ]
  },
  {
@@ -2447,7 +2533,8 @@
   "broadcaster": "PBS",
   "sources": [
    "nexonic",
-   "iptv-org"
+   "iptv-org",
+   "upload:all.txt"
   ]
  },
  {
@@ -2500,7 +2587,8 @@
   "broadcaster": "PBS Kids",
   "sources": [
    "nexonic",
-   "iptv-org"
+   "iptv-org",
+   "upload:all.txt"
   ]
  },
  {
@@ -2514,7 +2602,8 @@
   "broadcaster": "PBS Kids",
   "sources": [
    "nexonic",
-   "iptv-org"
+   "iptv-org",
+   "upload:all.txt"
   ]
  },
  {
@@ -2528,7 +2617,8 @@
   "broadcaster": "PBS Kids",
   "sources": [
    "nexonic",
-   "iptv-org"
+   "iptv-org",
+   "upload:all.txt"
   ]
  },
  {
@@ -2542,7 +2632,8 @@
   "broadcaster": "PBS Kids",
   "sources": [
    "nexonic",
-   "iptv-org"
+   "iptv-org",
+   "upload:all.txt"
   ]
  },
  {
@@ -2556,7 +2647,8 @@
   "broadcaster": "PBS Kids",
   "sources": [
    "nexonic",
-   "iptv-org"
+   "iptv-org",
+   "upload:all.txt"
   ]
  },
  {
@@ -2648,7 +2740,8 @@
   "broadcaster": "PBS",
   "sources": [
    "nexonic",
-   "iptv-org"
+   "iptv-org",
+   "upload:all.txt"
   ]
  },
  {
