@@ -1,0 +1,35 @@
+SATELLITE CHANNELS — ALL-IN-ONE LINKS
+
+1)  FULL COMBINED IPTV PLAYLIST (M3U) Includes the upstream combined
+    list of channels (official and community entries).
+    https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/main/playlists/all.m3u
+
+2)  ALTERNATIVE PUBLIC IPTV DIRECTORY
+    https://iptv-org.github.io/iptv/index.m3u
+
+3)  FREE-TV PLAYLIST
+    https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8
+
+4)  UPSTREAM PROJECT / PLAYLIST INDEX
+    https://github.com/nexonic-technologies/nexonic-iptv
+    https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/main/playlists/index.json
+
+5)  YOUR GITHUB REPOSITORY
+    https://github.com/KetoGames113/Satellite-Channels-URLs
+
+HOW TO OPEN IN VLC
+
+-   Open VLC.
+-   Choose Media > Open Network Stream (or equivalent on mobile).
+-   Paste the FULL COMBINED IPTV PLAYLIST URL from section 1.
+-   Press Play.
+
+NOTES
+
+-   This file is a link collection, not a downloaded copy of the channel
+    streams.
+-   Public playlist contents and stream availability can change at any
+    time.
+-   A stream being listed or reachable does not prove that its broadcast
+    is licensed for every region.
+-   Use only channels and streams you are authorized to watch.

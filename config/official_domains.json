@@ -1,0 +1,146 @@
+[
+ {
+  "domain": "alarabiya.net",
+  "broadcaster": "Al Arabiya",
+  "country": "AE",
+  "language": "Arabic"
+ },
+ {
+  "domain": "skynewsarabia.com",
+  "broadcaster": "Sky News Arabia",
+  "country": "AE",
+  "language": "Arabic"
+ },
+ {
+  "domain": "getaj.net",
+  "broadcaster": "Al Jazeera",
+  "country": "QA",
+  "language": null
+ },
+ {
+  "domain": "qna.org.qa",
+  "broadcaster": "Qatar News Agency",
+  "country": "QA",
+  "language": "Arabic"
+ },
+ {
+  "domain": "france24.com",
+  "broadcaster": "France 24",
+  "country": "FR",
+  "language": null
+ },
+ {
+  "domain": "publicsenat.fr",
+  "broadcaster": "Public Sénat",
+  "country": "FR",
+  "language": "French"
+ },
+ {
+  "domain": "cgtn.com",
+  "broadcaster": "CGTN",
+  "country": "CN",
+  "language": null
+ },
+ {
+  "domain": "cctvplus.com",
+  "broadcaster": "CCTV+",
+  "country": "CN",
+  "language": null
+ },
+ {
+  "domain": "hls.nhkworld.jp",
+  "broadcaster": "NHK World",
+  "country": "JP",
+  "language": null
+ },
+ {
+  "domain": "medya.trt.com.tr",
+  "broadcaster": "TRT",
+  "country": "TR",
+  "language": null
+ },
+ {
+  "domain": "rtve.es",
+  "broadcaster": "RTVE",
+  "country": "ES",
+  "language": "Spanish"
+ },
+ {
+  "domain": "rai.it",
+  "broadcaster": "RAI",
+  "country": "IT",
+  "language": "Italian"
+ },
+ {
+  "domain": "rtp.pt",
+  "broadcaster": "RTP",
+  "country": "PT",
+  "language": "Portuguese"
+ },
+ {
+  "domain": "err.ee",
+  "broadcaster": "ERR",
+  "country": "EE",
+  "language": null
+ },
+ {
+  "domain": "lrt.lt",
+  "broadcaster": "LRT",
+  "country": "LT",
+  "language": "Lithuanian"
+ },
+ {
+  "domain": "ard-mcdn.de",
+  "broadcaster": "ARD",
+  "country": "DE",
+  "language": "German"
+ },
+ {
+  "domain": "mcdn.ard.de",
+  "broadcaster": "ARD",
+  "country": "DE",
+  "language": "German"
+ },
+ {
+  "domain": "mcdn.br.de",
+  "broadcaster": "BR",
+  "country": "DE",
+  "language": "German"
+ },
+ {
+  "domain": "mcdn.ndr.de",
+  "broadcaster": "NDR",
+  "country": "DE",
+  "language": "German"
+ },
+ {
+  "domain": "mcdn.swr.de",
+  "broadcaster": "SWR",
+  "country": "DE",
+  "language": "German"
+ },
+ {
+  "domain": "mdn.ors.at",
+  "broadcaster": "ORF",
+  "country": "AT",
+  "language": "German"
+ },
+ {
+  "domain": "vrtcdn.be",
+  "broadcaster": "VRT",
+  "country": "BE",
+  "language": "Dutch"
+ },
+ {
+  "domain": "pbs.org",
+  "broadcaster": "PBS",
+  "country": "US",
+  "language": "English"
+ },
+ {
+  "domain": "pbskids.org",
+  "broadcaster": "PBS Kids",
+  "country": "US",
+  "language": "English"
+ }
+]

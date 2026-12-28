@@ -1,0 +1,5 @@
+[
+ {"name":"nexonic","url":"https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/main/playlists/all.m3u","repo":"https://github.com/nexonic-technologies/nexonic-iptv","license":"MIT (ترخيص المستودع فقط، لا يمنح حقوق البث)"},
+ {"name":"iptv-org","url":"https://iptv-org.github.io/iptv/index.m3u","repo":"https://github.com/iptv-org/iptv","license":"Unlicense (ترخيص المستودع فقط، لا يمنح حقوق البث)"},
+ {"name":"free-tv","url":"https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8","repo":"https://github.com/Free-TV/IPTV","license":"لم يُعثر على ملف LICENSE"}
+]

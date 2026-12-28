@@ -1,0 +1,23 @@
+[
+ {
+  "name": "nexonic",
+  "ok": true,
+  "entries": 6409,
+  "malformed": 0,
+  "local_copy": true
+ },
+ {
+  "name": "iptv-org",
+  "ok": true,
+  "entries": 18232,
+  "malformed": 16,
+  "local_copy": true
+ },
+ {
+  "name": "free-tv",
+  "ok": true,
+  "entries": 2194,
+  "malformed": 8,
+  "local_copy": true
+ }
+]
