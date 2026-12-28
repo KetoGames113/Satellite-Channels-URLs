@@ -1,5 +1,8 @@
 name: Update playlists
 on:
+  push:
+    branches: [main]
+    paths: ["uploads/**"]
   schedule:
     - cron: "17 3 * * *"
   workflow_dispatch:

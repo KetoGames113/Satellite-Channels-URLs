@@ -32,6 +32,21 @@ def parse(text):
             info, extra = None, []
     return out, bad
 
+def parse_any(text):
+    """Accept M3U, or plain lines holding a URL or "name | url"."""
+    text = text.lstrip("\ufeff \r\n")
+    if text.startswith("#EXTM3U"):
+        return parse(text)
+    if "#EXTINF" in text:
+        return parse("#EXTM3U\n" + text)
+    out = []
+    for line in text.splitlines():
+        m = re.search(r"https?://[^\s|]+", line)
+        if m:
+            name = line[:m.start()].strip(" |,-:\t") or urllib.parse.urlsplit(m.group()).hostname or "Unknown"
+            out.append({"extinf": "#EXTINF:-1," + name, "extra": [], "url": m.group()})
+    return out, 0
+
 def official(url, domains):
     p = urllib.parse.urlsplit(url)
     if p.username or p.password or SECRET.search(url):
@@ -62,6 +77,8 @@ def merge(found, previous, failed):
     return found
 
 def fetch(src, override):
+    if "path" in src:
+        return src["path"].read_text(encoding="utf-8-sig", errors="replace")
     if src["name"] in override:
         return pathlib.Path(override[src["name"]]).read_text(encoding="utf-8", errors="replace")
     req = urllib.request.Request(src["url"], headers={"User-Agent": UA})
@@ -104,13 +121,15 @@ def main():
     override = dict(s.split("=", 1) for s in args.source_file)
     load = lambda p: json.loads((ROOT / p).read_text(encoding="utf-8"))
     sources, domains = load("config/sources.json"), load("config/official_domains.json")
+    sources += [{"name": "upload:" + f.name, "path": f} for f in sorted((ROOT / "uploads").glob("*"))
+                if f.suffix.lower() in (".txt", ".m3u", ".m3u8")]
     old = ROOT / "data/channels.json"
     previous = {key(c["url"]): c for c in load("data/channels.json")} if old.exists() else {}
 
     found, failed, status, rejected = {}, set(), [], {}
     for src in sources:
         try:
-            entries, bad = parse(fetch(src, override))
+            entries, bad = (parse_any if "path" in src else parse)(fetch(src, override))
             if not entries: raise ValueError("no channels")
         except Exception as e:
             failed.add(src["name"])

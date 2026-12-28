@@ -48,3 +48,7 @@ python scripts/build.py --check
 ## إضافة رابط قائمة
 
 افتح [Update playlists](https://github.com/KetoGames113/Satellite-Channels-URLs/actions/workflows/update-playlists.yml) ثم Run workflow، الصق الرابط واضغط الزر الأخضر. تُضاف فقط الروابط التابعة للنطاقات في `config/official_domains.json`.
+
+## رفع ملفات TXT
+
+ارفع الملف من [صفحة الرفع](https://github.com/KetoGames113/Satellite-Channels-URLs/upload/main/uploads) ثم Commit changes. كل سطر فيه رابط أو "اسم | رابط"، أو بصيغة M3U. تُضاف فقط روابط النطاقات المعتمدة. الملف المرفوع نفسه يبقى علنياً في المستودع.
