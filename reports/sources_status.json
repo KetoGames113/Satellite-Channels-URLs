@@ -4,20 +4,20 @@
   "ok": true,
   "entries": 6409,
   "malformed": 0,
-  "local_copy": true
+  "local_copy": false
  },
  {
   "name": "iptv-org",
   "ok": true,
-  "entries": 18232,
-  "malformed": 16,
-  "local_copy": true
+  "entries": 11110,
+  "malformed": 14,
+  "local_copy": false
  },
  {
   "name": "free-tv",
   "ok": true,
   "entries": 2194,
   "malformed": 8,
-  "local_copy": true
+  "local_copy": false
  }
 ]
