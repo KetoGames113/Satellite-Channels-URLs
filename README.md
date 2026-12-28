@@ -44,3 +44,7 @@ python scripts/build.py --check
 ```
 
 لإضافة ناشر رسمي، أضف نطاقه إلى `config/official_domains.json` بعد التأكد من ملكيته.
+
+## إضافة رابط قائمة
+
+افتح [Update playlists](https://github.com/KetoGames113/Satellite-Channels-URLs/actions/workflows/update-playlists.yml) ثم Run workflow، الصق الرابط واضغط الزر الأخضر. تُضاف فقط الروابط التابعة للنطاقات في `config/official_domains.json`.
