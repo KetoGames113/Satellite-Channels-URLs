@@ -1,6 +1,6 @@
 # روابط غير متحقق من ترخيصها (غير منشورة)
 
-العدد: 13994. لا تُنشر الروابط نفسها. عدم إدراجها لا يعني أنها غير قانونية.
+العدد: 14015. لا تُنشر الروابط نفسها. عدم إدراجها لا يعني أنها غير قانونية.
 
 ## أكثر 100 مضيف
 
@@ -14,31 +14,31 @@
 | 88.212.15.50 | 85 |
 | cdn4.skygo.mn | 85 |
 | streams2.sofast.tv | 81 |
-| fta.ektv.in | 74 |
-| r.eu.cdn-redge.media | 71 |
+| fta.ektv.in | 73 |
 | 31.148.48.15 | 70 |
+| r.eu.cdn-redge.media | 70 |
 | ncdn.telewebion.ir | 67 |
 | stream.ottlive.co.in | 65 |
 | cdn3.wowza.com | 61 |
 | 92.114.85.87 | 57 |
+| samitaorigin.tangotv.in | 57 |
 | r.il.cdn-redge.media | 56 |
-| samitaorigin.tangotv.in | 56 |
 | rpn.bozztv.com | 53 |
 | livestream.telvue.com | 51 |
 | lotus.stingray.com | 49 |
 | 213.91.179.28 | 45 |
-| 23.237.104.106 | 43 |
+| 23.237.104.106 | 44 |
 | 183.giatvcdn.com | 42 |
 | a-cdn.klowdtv.com | 42 |
 | mumbai-edge.smartplaytv.in | 39 |
 | 141.94.193.53 | 38 |
 | freem3u.xyz | 38 |
+| rundle.tv | 37 |
 | stream.smotrim.ru | 37 |
 | cdn15.live-tv.cloud | 36 |
 | live.artidijitalmedya.com | 36 |
 | 186.33.57.100 | 34 |
 | ott-balancer.tvri.go.id | 32 |
-| rundle.tv | 31 |
 | 5f22d76e220e1.streamlock.net | 30 |
 | 91.235.165.117 | 30 |
 | dash2.antik.sk | 30 |
@@ -51,15 +51,16 @@
 | mdstrm.com | 28 |
 | stream.ads.ottera.tv | 28 |
 | vglivessai.akamaized.net | 28 |
-| 38.250.174.39 | 27 |
 | cdn-uw2-prod.tsv2.amagi.tv | 27 |
 | channels.trace.plus | 27 |
+| 38.250.174.39 | 26 |
 | d1msejlow1t3l4.cloudfront.net | 26 |
 | d2lk5u59tns74c.cloudfront.net | 26 |
 | live20.bozztv.com | 26 |
 | streams.tangotv.in | 26 |
 | v2.tustreaming.cl | 26 |
 | vs-cmaf-pushb-uk-live.akamaized.net | 26 |
+| 85.237.89.70 | 25 |
 | bantel-cdn1.iptvperu.tv | 25 |
 | cloudfront44.lexanetwork.com | 25 |
 | live-fi.tvkaista.net | 25 |
@@ -82,7 +83,6 @@
 | viewmedia7219.bozztv.com | 22 |
 | 15.204.246.24 | 21 |
 | 190.181.61.93 | 21 |
-| 85.237.89.70 | 21 |
 | live-evg8.tv360.bitel.com.pe | 21 |
 | stream-us-east-1.getpublica.com | 21 |
 | stream.oursnetworktv.com | 21 |
