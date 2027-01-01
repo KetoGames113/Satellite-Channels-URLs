@@ -230,7 +230,7 @@
   ]
  },
  {
-  "extinf": "#EXTINF:-1 tvg-id=\"ORFSportPlus.at@SD\" tvg-name=\"ORF Sport+\" tvg-country=\"AT\" tvg-language=\"German\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/ORF_Sport%2B.svg/960px-ORF_Sport%2B.svg.png\" group-title=\"Austria\" x-tier=\"community\" x-status=\"verified\" x-quality=\"720p\",ORF Sport+",
+  "extinf": "#EXTINF:-1 tvg-id=\"ORFSportPlus.at@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/ORF_Sport%2B.svg/960px-ORF_Sport%2B.svg.png\" group-title=\"Sports\",ORF Sport+",
   "extra": [],
   "url": "https://test02.mdn.ors.at/orf/orfs/qxa/manifest.m3u8",
   "name": "ORF Sport+",
@@ -239,7 +239,6 @@
   "category": "Sports",
   "broadcaster": "ORF",
   "sources": [
-   "nexonic",
    "iptv-org",
    "upload:all.txt"
   ]
@@ -1212,19 +1211,6 @@
   ]
  },
  {
-  "extinf": "#EXTINF:-1 tvg-id=\"TVEInternacionalAsiaOceania.es@SD\" tvg-logo=\"https://i.ibb.co/RpKLCMvp/tve.png\" group-title=\"General;Public\",TVE Internacional Asia-Oceania (576p) [Geo-blocked]",
-  "extra": [],
-  "url": "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_asia_main_576.m3u8",
-  "name": "TVE Internacional Asia-Oceania (576p) [Geo-blocked]",
-  "country": "ES",
-  "language": "Spanish",
-  "category": "General",
-  "broadcaster": "RTVE",
-  "sources": [
-   "iptv-org"
-  ]
- },
- {
   "extinf": "#EXTINF:-1 tvg-id=\"TVEInternacionalAsiaOceania.es@HD\" tvg-logo=\"https://i.ibb.co/RpKLCMvp/tve.png\" group-title=\"General;Public\",TVE Internacional Asia-Oceania HD (1080p) [Geo-blocked]",
   "extra": [],
   "url": "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_asia_main_1080.m3u8",
@@ -1304,6 +1290,19 @@
   "broadcaster": "CGTN",
   "sources": [
    "free-tv"
+  ]
+ },
+ {
+  "extinf": "#EXTINF:-1 tvg-id=\"France24.fr@French\" tvg-logo=\"https://i.imgur.com/u8N6uoj.png\" group-title=\"News\",France 24 (1080p)",
+  "extra": [],
+  "url": "https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_5000.m3u8",
+  "name": "France 24 (1080p)",
+  "country": "FR",
+  "language": "Unspecified",
+  "category": "News",
+  "broadcaster": "France 24",
+  "sources": [
+   "iptv-org"
   ]
  },
  {

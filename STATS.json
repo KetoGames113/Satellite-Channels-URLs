@@ -1,11 +1,11 @@
 {
- "updated_utc": "2026-12-31T11:10Z",
+ "updated_utc": "2027-01-01T11:17Z",
  "channels": 196,
- "unverified_excluded": 14093,
+ "unverified_excluded": 14116,
  "sources_ok": 4,
  "sources_failed": [],
  "streams_checked": true,
- "streams_failed_check": 28,
+ "streams_failed_check": 34,
  "by_country": {
   "AE": 9,
   "AT": 8,
@@ -13,8 +13,8 @@
   "CN": 18,
   "DE": 13,
   "EE": 6,
-  "ES": 28,
-  "FR": 9,
+  "ES": 27,
+  "FR": 10,
   "IT": 23,
   "JP": 3,
   "LT": 6,
@@ -44,16 +44,16 @@
   "Portuguese": 13,
   "Russian": 1,
   "Russian;Estonian": 1,
-  "Spanish": 31,
+  "Spanish": 30,
   "Turkish": 8,
-  "Unspecified": 21
+  "Unspecified": 22
  },
  "by_category": {
   "Documentary": 2,
-  "General": 137,
+  "General": 136,
   "Kids": 8,
   "Music": 1,
-  "News": 44,
+  "News": 45,
   "Sports": 4
  }
 }

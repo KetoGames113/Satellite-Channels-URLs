@@ -190,7 +190,7 @@
 
 - [ETV+](https://sb.err.ee/live/etvpluss.m3u8)
 
-## Spanish (31)
+## Spanish (30)
 
 - [CGTN Español](https://news.cgtn.com/resource/live/espanol/cgtn-e.m3u8)
 - [CGTN Spanish](https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8)
@@ -216,7 +216,6 @@
 - [Teledeporte](https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8)
 - [TVE Internacional America](https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_576.m3u8)
 - [TVE Internacional America HD (1080p) (Geo-blocked)](https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_1080.m3u8)
-- [TVE Internacional Asia-Oceania (576p) (Geo-blocked)](https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_asia_main_576.m3u8)
 - [TVE Internacional Asia-Oceania HD (1080p) (Geo-blocked)](https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_asia_main_1080.m3u8)
 - [TVE Internacional Europa-Asia](https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_eu_main_dvr_1080.m3u8)
 - [TVE Internacional Europe HD (1080p) (Geo-blocked)](https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_eu_main_1080.m3u8)
@@ -235,12 +234,13 @@
 - [TRT Türk](https://tv-trtturk.medya.trt.com.tr/master.m3u8)
 - [TRT Çocuk](https://tv-trtcocuk.medya.trt.com.tr/master.m3u8)
 
-## Unspecified (21)
+## Unspecified (22)
 
 - [CGTN](https://news.cgtn.com/resource/live/english/cgtn-news.m3u8)
 - [ETV Ⓖ](http://sb.err.ee/live/etv.m3u8)
 - [ETV+ Ⓖ](http://sb.err.ee/live/etvpluss.m3u8)
 - [ETV2 Ⓖ](http://sb.err.ee/live/etv2.m3u8)
+- [France 24 (1080p)](https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_5000.m3u8)
 - [France 24 Spanish (1080p)](https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8)
 - [NHK WORLD JAPAN](https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8)
 - [Al Jazeera (1080p)](https://live-hls-apps-aja-fa.getaj.net/AJA/01.m3u8)

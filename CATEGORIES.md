@@ -5,7 +5,7 @@
 - [TRT Belgesel](https://tv-trtbelgesel-dai.medya.trt.com.tr/master.m3u8)
 - [TRT Belgesel (720p)](https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8)
 
-## General (137)
+## General (136)
 
 - [Hitradio O3](https://studiocam-oe3.mdn.ors.at/orf/studiocam_oe3/q6a/master.m3u8)
 - [Hitradio O3 (720p)](https://studiocam-oe3.mdn.ors.at/orf/studiocam_oe3/q6a/manifest.mpd)
@@ -68,7 +68,6 @@
 - [RNE para todos (720p)](https://rtvelivestream.rtve.es/rtvesec/rne/rne_para_todos_main.m3u8)
 - [TVE Internacional America](https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_576.m3u8)
 - [TVE Internacional America HD (1080p) (Geo-blocked)](https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_1080.m3u8)
-- [TVE Internacional Asia-Oceania (576p) (Geo-blocked)](https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_asia_main_576.m3u8)
 - [TVE Internacional Asia-Oceania HD (1080p) (Geo-blocked)](https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_asia_main_1080.m3u8)
 - [TVE Internacional Europa-Asia](https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_eu_main_dvr_1080.m3u8)
 - [TVE Internacional Europe HD (1080p) (Geo-blocked)](https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_eu_main_1080.m3u8)
@@ -160,7 +159,7 @@
 
 - [TRT Müzik](https://tv-trtmuzik.medya.trt.com.tr/master.m3u8)
 
-## News (44)
+## News (45)
 
 - [Al Arabiya](https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8)
 - [Al Arabiya Business](https://live.alarabiya.net/alarabiapublish/aswaaq.smil/playlist.m3u8)
@@ -184,6 +183,7 @@
 - [CGTN العربية](https://arabic-livews.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8)
 - [RTVE 24H](https://ztnr.rtve.es/ztnr/1694255.m3u8)
 - [CGTN Français](https://news.cgtn.com/resource/live/french/cgtn-f.m3u8)
+- [France 24 (1080p)](https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_5000.m3u8)
 - [France 24 Arabic](https://live.france24.com/hls/live/2037222/F24_AR_HI_HLS/master_5000.m3u8)
 - [France 24 Arabic (1080p)](https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_5000.m3u8)
 - [France 24 English](https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_5000.m3u8)
