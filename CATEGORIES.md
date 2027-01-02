@@ -5,7 +5,7 @@
 - [TRT Belgesel](https://tv-trtbelgesel-dai.medya.trt.com.tr/master.m3u8)
 - [TRT Belgesel (720p)](https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8)
 
-## General (136)
+## General (133)
 
 - [Hitradio O3](https://studiocam-oe3.mdn.ors.at/orf/studiocam_oe3/q6a/master.m3u8)
 - [Hitradio O3 (720p)](https://studiocam-oe3.mdn.ors.at/orf/studiocam_oe3/q6a/manifest.mpd)
@@ -30,7 +30,6 @@
 - [Close-Up China](https://fastlive.cctvplus.com/out/v1/8b4721e0e55f41c0b6dc1f62a79f4a2d/index.m3u8)
 - [Discovering China](https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index.m3u8)
 - [ARD-alpha](https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8)
-- [ARD-alpha HD (576p) (Geo-blocked)](https://mcdn.br.de/br/fs/ard_alpha/hls/de/master540p1600.m3u8)
 - [BR Fernsehen](https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8)
 - [BR Fernsehen Süd](https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8)
 - [Das Erste](https://daserste-live.ard-mcdn.de/daserste/live/hls/int/master.m3u8)
@@ -100,9 +99,7 @@
 - [LRT Klasika](https://stream-live.lrt.lt/klasika/master.m3u8)
 - [LRT Lituanica](https://stream-live.lrt.lt/lituanica/master.m3u8)
 - [LRT Opus](https://stream-live.lrt.lt/opus/master.m3u8)
-- [LRT Plius (1080p) (Geo-blocked)](https://stream-live.lrt.lt/plius/master.m3u8)
 - [LRT Radijas](https://stream-live.lrt.lt/radijas/master.m3u8)
-- [LRT TV (1080p) (Geo-blocked)](https://stream-syncwords.lrt.lt/out/v1/channel-group-lrt-portal-prod-01/channel-lrt-portal-prod-01/endpoint-lrt-portal-prod-01/index.m3u8)
 - [RTP 1 (720p) (Not 24/7)](https://streaming-live.rtp.pt/liverepeater/rtp1HD.smil/playlist.m3u8)
 - [RTP 2 (720p) (Not 24/7)](https://streaming-live.rtp.pt/liverepeater/rtp2HD.smil/playlist.m3u8)
 - [RTP Acores (720p) (Not 24/7)](https://streaming-live.rtp.pt/liverepeater/smil:rtpacoresHD.smil/playlist.m3u8)

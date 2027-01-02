@@ -56,10 +56,9 @@
 - [Close-Up China](https://fastlive.cctvplus.com/out/v1/8b4721e0e55f41c0b6dc1f62a79f4a2d/index.m3u8)
 - [Discovering China](https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index.m3u8)
 
-## DE (13)
+## DE (12)
 
 - [ARD-alpha](https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8)
-- [ARD-alpha HD (576p) (Geo-blocked)](https://mcdn.br.de/br/fs/ard_alpha/hls/de/master540p1600.m3u8)
 - [BR Fernsehen](https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8)
 - [BR Fernsehen Süd](https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8)
 - [Das Erste](https://daserste-live.ard-mcdn.de/daserste/live/hls/int/master.m3u8)
@@ -156,14 +155,12 @@
 - [NHK World Premium](https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8)
 - [NHK World-Japan](https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8)
 
-## LT (6)
+## LT (4)
 
 - [LRT Klasika](https://stream-live.lrt.lt/klasika/master.m3u8)
 - [LRT Lituanica](https://stream-live.lrt.lt/lituanica/master.m3u8)
 - [LRT Opus](https://stream-live.lrt.lt/opus/master.m3u8)
-- [LRT Plius (1080p) (Geo-blocked)](https://stream-live.lrt.lt/plius/master.m3u8)
 - [LRT Radijas](https://stream-live.lrt.lt/radijas/master.m3u8)
-- [LRT TV (1080p) (Geo-blocked)](https://stream-syncwords.lrt.lt/out/v1/channel-group-lrt-portal-prod-01/channel-lrt-portal-prod-01/endpoint-lrt-portal-prod-01/index.m3u8)
 
 ## PT (13)
 

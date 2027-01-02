@@ -2,21 +2,21 @@
  {
   "name": "nexonic",
   "ok": true,
-  "entries": 6193,
+  "entries": 6189,
   "malformed": 0,
   "local_copy": false
  },
  {
   "name": "iptv-org",
   "ok": true,
-  "entries": 11192,
+  "entries": 11084,
   "malformed": 14,
   "local_copy": false
  },
  {
   "name": "free-tv",
   "ok": true,
-  "entries": 2194,
+  "entries": 2195,
   "malformed": 8,
   "local_copy": false
  },

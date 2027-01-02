@@ -626,7 +626,7 @@
   ]
  },
  {
-  "extinf": "#EXTINF:-1 tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/ARD_alpha.svg/960px-ARD_alpha.svg.png\" tvg-id=\"ARDalpha.de@SD\" tvg-name=\"ARD-alpha\" tvg-country=\"DE\" tvg-language=\"German\" group-title=\"Germany\",ARD-alpha",
+  "extinf": "#EXTINF:-1 tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/ARD_alpha.svg/500px-ARD_alpha.svg.png\" tvg-id=\"ARDalpha.de@SD\" tvg-name=\"ARD-alpha\" tvg-country=\"DE\" tvg-language=\"German\" group-title=\"Germany\",ARD-alpha",
   "extra": [],
   "url": "https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8",
   "name": "ARD-alpha",
@@ -636,25 +636,8 @@
   "broadcaster": "BR",
   "sources": [
    "nexonic",
-   "iptv-org",
    "free-tv",
    "upload:all.txt"
-  ]
- },
- {
-  "extinf": "#EXTINF:-1 tvg-id=\"ARDalpha.de@HD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/ARD_alpha.svg/960px-ARD_alpha.svg.png\" http-referrer=\"mcdr.br.de\" http-user-agent=\"Mozilla/5.0 (Linux; Android 17:; SM-S936B Build/CP2A.260605.016; wv) AppleWebKit/537.36 (KHTML,like Gecko) Verslon/4.0 Chrome/161.0.8219.7 Mobile Safari/537.36\" group-title=\"Education\",ARD-alpha HD (576p) [Geo-blocked]",
-  "extra": [
-   "#EXTVLCOPT:http-referrer=mcdr.br.de",
-   "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 17:; SM-S936B Build/CP2A.260605.016; wv) AppleWebKit/537.36 (KHTML,like Gecko) Verslon/4.0 Chrome/161.0.8219.7 Mobile Safari/537.36"
-  ],
-  "url": "https://mcdn.br.de/br/fs/ard_alpha/hls/de/master540p1600.m3u8",
-  "name": "ARD-alpha HD (576p) [Geo-blocked]",
-  "country": "DE",
-  "language": "German",
-  "category": "General",
-  "broadcaster": "BR",
-  "sources": [
-   "iptv-org"
   ]
  },
  {
@@ -1347,7 +1330,7 @@
   ]
  },
  {
-  "extinf": "#EXTINF:-1 tvg-id=\"France24.fr@English\" tvg-logo=\"https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png\" group-title=\"News\",France 24 English (1080p)",
+  "extinf": "#EXTINF:-1 tvg-id=\"France24.fr@English\" tvg-logo=\"https://dtil.tmsimg.com/assets/s159111_ld_h15_aa.png?lock=720x540\" group-title=\"News\",France 24 English (1080p)",
   "extra": [],
   "url": "https://france24.lls.pbs.org/index.m3u8",
   "name": "France 24 English (1080p)",
@@ -1768,7 +1751,7 @@
   ]
  },
  {
-  "extinf": "#EXTINF:-1 tvg-logo=\"https://i.imgur.com/Fa8Vhu0.png\" tvg-id=\"LRTKlasika.lt@SD\" tvg-name=\"LRT Klasika\" tvg-country=\"LT\" tvg-language=\"Lithuanian\" group-title=\"Lithuania\",LRT Klasika",
+  "extinf": "#EXTINF:-1 tvg-id=\"LRTKlasika.lt@SD\" tvg-name=\"LRT Klasika\" tvg-country=\"LT\" tvg-language=\"Lithuanian\" group-title=\"Lithuania\",LRT Klasika",
   "extra": [],
   "url": "https://stream-live.lrt.lt/klasika/master.m3u8",
   "name": "LRT Klasika",
@@ -1778,7 +1761,6 @@
   "broadcaster": "LRT",
   "sources": [
    "nexonic",
-   "iptv-org",
    "upload:all.txt"
   ]
  },
@@ -1799,7 +1781,7 @@
   ]
  },
  {
-  "extinf": "#EXTINF:-1 tvg-logo=\"https://i.imgur.com/oLuZTMH.png\" tvg-id=\"LRTOpus.lt@SD\" tvg-name=\"LRT Opus\" tvg-country=\"LT\" tvg-language=\"Lithuanian\" group-title=\"Lithuania\",LRT Opus",
+  "extinf": "#EXTINF:-1 tvg-id=\"LRTOpus.lt@SD\" tvg-name=\"LRT Opus\" tvg-country=\"LT\" tvg-language=\"Lithuanian\" group-title=\"Lithuania\",LRT Opus",
   "extra": [],
   "url": "https://stream-live.lrt.lt/opus/master.m3u8",
   "name": "LRT Opus",
@@ -1809,25 +1791,11 @@
   "broadcaster": "LRT",
   "sources": [
    "nexonic",
-   "iptv-org",
    "upload:all.txt"
   ]
  },
  {
-  "extinf": "#EXTINF:-1 tvg-id=\"LRTPlius.lt@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/LRT_Plius_Logo_2022.svg/960px-LRT_Plius_Logo_2022.svg.png\" group-title=\"Culture;Sports\",LRT Plius (1080p) [Geo-blocked]",
-  "extra": [],
-  "url": "https://stream-live.lrt.lt/plius/master.m3u8",
-  "name": "LRT Plius (1080p) [Geo-blocked]",
-  "country": "LT",
-  "language": "Lithuanian",
-  "category": "General",
-  "broadcaster": "LRT",
-  "sources": [
-   "iptv-org"
-  ]
- },
- {
-  "extinf": "#EXTINF:-1 tvg-logo=\"https://i.imgur.com/gYoaqju.png\" tvg-id=\"LRTRadijas.lt@SD\" tvg-name=\"LRT Radijas\" tvg-country=\"LT\" tvg-language=\"Lithuanian\" group-title=\"Lithuania\",LRT Radijas",
+  "extinf": "#EXTINF:-1 tvg-id=\"LRTRadijas.lt@SD\" tvg-name=\"LRT Radijas\" tvg-country=\"LT\" tvg-language=\"Lithuanian\" group-title=\"Lithuania\",LRT Radijas",
   "extra": [],
   "url": "https://stream-live.lrt.lt/radijas/master.m3u8",
   "name": "LRT Radijas",
@@ -1837,21 +1805,7 @@
   "broadcaster": "LRT",
   "sources": [
    "nexonic",
-   "iptv-org",
    "upload:all.txt"
-  ]
- },
- {
-  "extinf": "#EXTINF:-1 tvg-id=\"LRTTV.lt@SD\" tvg-logo=\"https://i.imgur.com/FL2ZuGC.png\" group-title=\"General\",LRT TV (1080p) [Geo-blocked]",
-  "extra": [],
-  "url": "https://stream-syncwords.lrt.lt/out/v1/channel-group-lrt-portal-prod-01/channel-lrt-portal-prod-01/endpoint-lrt-portal-prod-01/index.m3u8",
-  "name": "LRT TV (1080p) [Geo-blocked]",
-  "country": "LT",
-  "language": "Lithuanian",
-  "category": "General",
-  "broadcaster": "LRT",
-  "sources": [
-   "iptv-org"
   ]
  },
  {
@@ -2537,7 +2491,7 @@
   ]
  },
  {
-  "extinf": "#EXTINF:-1 tvg-id=\"PBS.us@KCET\" tvg-logo=\"https://i.imgur.com/8c8isLj.png\" group-title=\"Education\",PBS KCET",
+  "extinf": "#EXTINF:-1 tvg-id=\"PBS.us@KCET\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/KCET_2021_logo.svg/960px-KCET_2021_logo.svg.png\" group-title=\"Education\",PBS KCET",
   "extra": [],
   "url": "https://kcetdt.lls.pbs.org/kcetdt-hls_720p.m3u8",
   "name": "PBS KCET",
@@ -2550,7 +2504,7 @@
   ]
  },
  {
-  "extinf": "#EXTINF:-1 tvg-id=\"PBS.us@KETS\" tvg-logo=\"https://i.imgur.com/8c8isLj.png\" group-title=\"Education\",PBS KETS [Geo-blocked]",
+  "extinf": "#EXTINF:-1 tvg-id=\"PBS.us@KETS\" tvg-logo=\"https://i.imgur.com/dNBZLtD.png\" group-title=\"Education\",PBS KETS [Geo-blocked]",
   "extra": [],
   "url": "https://ketsdt.lls.pbs.org/out/v1/03c094dbd7874a4a8c3fe9fb10081bdb/index.m3u8",
   "name": "PBS KETS [Geo-blocked]",
@@ -2563,7 +2517,7 @@
   ]
  },
  {
-  "extinf": "#EXTINF:-1 tvg-id=\"PBS.us@KHET\" tvg-logo=\"https://i.imgur.com/8c8isLj.png\" group-title=\"Education\",PBS KHET (1080p) [Not 24/7]",
+  "extinf": "#EXTINF:-1 tvg-id=\"PBS.us@KHET\" tvg-logo=\"https://i.imgur.com/O5uOeQh.png\" group-title=\"Education\",PBS KHET (1080p) [Not 24/7]",
   "extra": [],
   "url": "https://khetdt.lls.pbs.org/out/v1/7ec7903413294b72bb64f83963d8ea9b/index.m3u8",
   "name": "PBS KHET (1080p) [Not 24/7]",
@@ -2651,7 +2605,7 @@
   ]
  },
  {
-  "extinf": "#EXTINF:-1 tvg-id=\"PBS.us@KMOSTV\" tvg-logo=\"https://i.imgur.com/8c8isLj.png\" group-title=\"Education\",PBS KMOS-TV (1080p) [Geo-blocked]",
+  "extinf": "#EXTINF:-1 tvg-id=\"PBS.us@KMOSTV\" tvg-logo=\"https://i.imgur.com/2W1XVCO.png\" group-title=\"Education\",PBS KMOS-TV (1080p) [Geo-blocked]",
   "extra": [],
   "url": "https://hls-kmosdt.lls.cdn.pbs.org/hls/live/index.m3u8",
   "name": "PBS KMOS-TV (1080p) [Geo-blocked]",
@@ -2703,7 +2657,7 @@
   ]
  },
  {
-  "extinf": "#EXTINF:-1 tvg-id=\"PBS.us@WEDQ\" tvg-logo=\"https://i.imgur.com/8c8isLj.png\" group-title=\"Education\",PBS WEDQ (1080p)",
+  "extinf": "#EXTINF:-1 tvg-id=\"PBS.us@WEDQ\" tvg-logo=\"https://i.imgur.com/FfEebzW.png\" group-title=\"Education\",PBS WEDQ (1080p)",
   "extra": [],
   "url": "https://wedqdt4.lls.pbs.org/wedqdt4-hls.m3u8",
   "name": "PBS WEDQ (1080p)",

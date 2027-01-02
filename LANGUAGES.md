@@ -103,7 +103,7 @@
 - [France 24 Français](https://live.france24.com/hls/live/2037179/F24_FR_HI_HLS/master_5000.m3u8)
 - [Public Sénat](https://www.publicsenat.fr/direct)
 
-## German (21)
+## German (20)
 
 - [Hitradio O3](https://studiocam-oe3.mdn.ors.at/orf/studiocam_oe3/q6a/master.m3u8)
 - [Hitradio O3 (720p)](https://studiocam-oe3.mdn.ors.at/orf/studiocam_oe3/q6a/manifest.mpd)
@@ -114,7 +114,6 @@
 - [ORF Kids](https://web12.mdn.ors.at/orf/web12/qxa/manifest.mpd)
 - [ORF Sport+](https://test02.mdn.ors.at/orf/orfs/qxa/manifest.m3u8)
 - [ARD-alpha](https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8)
-- [ARD-alpha HD (576p) (Geo-blocked)](https://mcdn.br.de/br/fs/ard_alpha/hls/de/master540p1600.m3u8)
 - [BR Fernsehen](https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8)
 - [BR Fernsehen Süd](https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8)
 - [Das Erste](https://daserste-live.ard-mcdn.de/daserste/live/hls/int/master.m3u8)
@@ -157,14 +156,12 @@
 
 - [TRT Kurdî](https://tv-trtkurdi.medya.trt.com.tr/master.m3u8)
 
-## Lithuanian (6)
+## Lithuanian (4)
 
 - [LRT Klasika](https://stream-live.lrt.lt/klasika/master.m3u8)
 - [LRT Lituanica](https://stream-live.lrt.lt/lituanica/master.m3u8)
 - [LRT Opus](https://stream-live.lrt.lt/opus/master.m3u8)
-- [LRT Plius (1080p) (Geo-blocked)](https://stream-live.lrt.lt/plius/master.m3u8)
 - [LRT Radijas](https://stream-live.lrt.lt/radijas/master.m3u8)
-- [LRT TV (1080p) (Geo-blocked)](https://stream-syncwords.lrt.lt/out/v1/channel-group-lrt-portal-prod-01/channel-lrt-portal-prod-01/endpoint-lrt-portal-prod-01/index.m3u8)
 
 ## Portuguese (13)
 
